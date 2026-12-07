@@ -115,9 +115,32 @@ def badges():
         _badge("sec-" + slug, label, 26, 12, icon=icon, dot=None if icon else ACC, weight=500, stroke_op=.25)
 
 
+def fingerprint(path):
+    """Rename hero.svg to hero-<hash>.svg and point the README at it.
+
+    GitHub and browsers cache images by URL, so a changed image under the
+    same name can keep showing the old one. A new name per change avoids that.
+    """
+    import glob
+    import hashlib
+    import re
+    digest = hashlib.sha256(open(path, "rb").read()).hexdigest()[:8]
+    stem = os.path.splitext(os.path.basename(path))[0]
+    final = os.path.join(OUT, f"{stem}-{digest}.svg")
+    for old in glob.glob(os.path.join(OUT, f"{stem}-*.svg")):
+        if old != final:
+            os.remove(old)
+    os.replace(path, final)
+    readme = os.path.join(ROOT, "README.md")
+    text = open(readme).read()
+    text = re.sub(rf"assets/{stem}(-[0-9a-f]{{8}})?\.svg", f"assets/{stem}-{digest}.svg", text)
+    open(readme, "w").write(text)
+    return final
+
+
 if __name__ == "__main__":
     os.makedirs(OUT, exist_ok=True)
-    p = hero()
+    p = fingerprint(hero())
     print(f"{os.path.getsize(p) / 1024:.1f} KB  {os.path.relpath(p, ROOT)}")
     badges()
     print(f"{len(os.listdir(os.path.join(OUT, 'badges')))} badges in assets/badges")
