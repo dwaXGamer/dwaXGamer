@@ -8,6 +8,7 @@ look comes from gradients and a bright rim, which cost nothing to render.
 """
 import os
 
+from glass import icon_path
 from glass import ACC, ACC2, BG, GREEN, ICE, INDIGO, MUTED, Doc, data_uri
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
@@ -65,7 +66,58 @@ def hero():
     return d.save(os.path.join(OUT, "hero.svg"))
 
 
+# ── badges ────────────────────────────────────────────────────────────────
+# Tiny static SVGs served from this repo. External badge services time out
+# behind GitHub's image proxy, so these are generated here instead. Text uses
+# system fonts with textLength pinned to Inter's metrics, so widths always fit.
+SANS = "-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif"
+
+
+def _badge(name, label, h, size, icon=None, fg=ICE, icon_fg=ACC, bg="#0d1117",
+           stroke=ACC, stroke_op=.35, dot=None, pad=None, weight=600):
+    pad = pad if pad is not None else round(h * .42)
+    tw = Doc.measure(label, size, "sansb" if weight >= 600 else "sans")
+    isz = round(h * .5)
+    x = pad
+    parts = []
+    if icon:
+        d = icon_path(icon)
+        rule = ' fill-rule="evenodd"' if "evenodd" in open(os.path.join(os.path.dirname(__file__), "icons", icon + ".svg")).read() else ""
+        parts.append(f'<path{rule} fill="{icon_fg}" transform="translate({x} {(h - isz) / 2}) scale({isz / 24})" d="{d}"/>')
+        x += isz + round(h * .25)
+    if dot:
+        parts.append(f'<circle cx="{x + 3}" cy="{h / 2}" r="3" fill="{dot}"/>')
+        x += 6 + round(h * .25)
+    parts.append(f'<text x="{x}" y="{h / 2 + size * .36:.1f}" fill="{fg}" font-family="{SANS}" font-size="{size}" '
+                 f'font-weight="{weight}" textLength="{tw:.1f}" lengthAdjust="spacingAndGlyphs">{label.replace("&", "&amp;")}</text>')
+    w = round(x + tw + pad)
+    svg = (f'<svg xmlns="http://www.w3.org/2000/svg" width="{w}" height="{h}" viewBox="0 0 {w} {h}" role="img" aria-label="{label.replace("&", "&amp;")}">'
+           f'<rect x=".5" y=".5" width="{w - 1}" height="{h - 1}" rx="{h / 2 - .5}" fill="{bg}" stroke="{stroke}" stroke-opacity="{stroke_op}"/>'
+           f'{"".join(parts)}</svg>')
+    path = os.path.join(OUT, "badges", name + ".svg")
+    with open(path, "w") as fh:
+        fh.write(svg)
+    return path
+
+
+def badges():
+    os.makedirs(os.path.join(OUT, "badges"), exist_ok=True)
+    for name, label, icon in [("portfolio", "Portfolio", "terminal"), ("linkedin", "LinkedIn", "linkedin"),
+                              ("email", "Email", "gmail"), ("x", "X", "x"), ("instagram", "Instagram", "instagram")]:
+        _badge(name, label, 34, 14, icon=icon)
+    for name, label, col in [("live", "live", "#3fb950"), ("building", "building", "#d29922"),
+                             ("rolling-out", "rolling out", ACC), ("mobile-app", "mobile app", "#a371f7")]:
+        _badge("status-" + name, label, 20, 11, fg=col, stroke=col, stroke_op=.5, bg="#0d1117", dot=col, weight=500)
+    for label, icon in [("Wireshark", "wireshark"), ("Burp Suite", "burpsuite"), ("Metasploit", "metasploit"),
+                        ("Kali Linux", "kalilinux"), ("Nmap", None), ("Sophos Firewall", None),
+                        ("SIEM & SOAR", None), ("Incident Response", None)]:
+        slug = label.lower().replace(" & ", "-").replace(" ", "-")
+        _badge("sec-" + slug, label, 26, 12, icon=icon, dot=None if icon else ACC, weight=500, stroke_op=.25)
+
+
 if __name__ == "__main__":
     os.makedirs(OUT, exist_ok=True)
     p = hero()
     print(f"{os.path.getsize(p) / 1024:.1f} KB  {os.path.relpath(p, ROOT)}")
+    badges()
+    print(f"{len(os.listdir(os.path.join(OUT, 'badges')))} badges in assets/badges")
