@@ -1,135 +1,73 @@
-<!-- ══════════════════════ BANNER ══════════════════════ -->
-<p align="center">
-  <img src="./logo.png" alt="dwaX" width="340" />
-</p>
+<!--
+  Every card below is a hand-built liquid-glass SVG from scripts/build.py.
+  Edit the content there and run:  python scripts/build.py
+-->
 
-<!-- ══════════════════════ TYPING ══════════════════════ -->
 <p align="center">
-  <a href="https://github.com/dwaXGamer">
-    <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=22&pause=1000&color=38B6FF&center=true&vCenter=true&width=650&height=45&lines=Aspiring+Blue+Teamer;Learning+Cloud+Security+%26+AI+Automation;IT+Support+%E2%86%92+Cybersecurity;Building+secure+systems%2C+one+project+at+a+time" alt="Typing SVG" />
+  <a href="https://dwayne-mhlanga.vercel.app">
+    <img src="assets/hero.svg" width="100%" alt="Dwayne Mhlanga — software developer with a cyber sense. IT Consultant & Developer at July28 Group, Harare, Zimbabwe." />
   </a>
 </p>
 
-<!-- ══════════════════════ BADGES ══════════════════════ -->
-<p align="center">
-  <img src="https://img.shields.io/badge/📍_Harare,_Zimbabwe-041828?style=flat-square&labelColor=041828&color=38b6ff" alt="Location"/>
-  <img src="https://img.shields.io/badge/🛡️_Blue_Team_+_Cloud-041828?style=flat-square&labelColor=041828&color=38b6ff" alt="Focus"/>
-  <img src="https://img.shields.io/badge/💼_Open_to_internships-041828?style=flat-square&labelColor=041828&color=22c55e" alt="Status"/>
-</p>
-
-<br/>
-
-<!-- ══════════════════════ WHOAMI ══════════════════════ -->
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=20&pause=99999&color=38B6FF&width=200&height=32&lines=%24+whoami" alt="whoami" />
-
-> I'm **Dwayne Mhlanga** — known online as **dwaX**. I came up through **IT support**, and now I'm moving into **cybersecurity**, focused on **blue teaming and cloud security**. I spent my support years fixing what was broken; now I'm learning to spot what's weak *before* someone else does.
-
-```yaml
-name:      Dwayne Mhlanga (dwaX)
-role:      Cybersecurity Student · Aspiring Blue Teamer
-studying:  BSc Cybersecurity & Forensic Auditing @ UZ
-from:      IT Support  →  Blue Team + Cloud Security
-building:  CipherNest — my own SIEM, learning detection from the inside out
-location:  Harare, Zimbabwe  (open to remote & internships)
-offclock:  chess · design · anything security-related
-```
-
-<br/>
-
-<!-- ══════════════════════ PROJECTS ══════════════════════ -->
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=20&pause=99999&color=38B6FF&width=300&height=32&lines=%24+ls+-la+projects%2F" alt="projects" />
-
-<table>
-  <tr>
-    <td width="50%" valign="top">
-      <h3>🛡️ CipherNest</h3>
-      <p>A <b>SIEM</b> built from scratch — log ingestion, correlation rules & alerting. Made to <i>understand</i> detection, not just use it.</p>
-      <p>
-        <img src="https://img.shields.io/badge/Python-041828?style=flat-square&logo=python&logoColor=38b6ff"/>
-        <img src="https://img.shields.io/badge/Linux-041828?style=flat-square&logo=linux&logoColor=38b6ff"/>
-        <img src="https://img.shields.io/badge/Bash-041828?style=flat-square&logo=gnubash&logoColor=38b6ff"/>
-      </p>
-      <a href="https://github.com/dwaXGamer">→ view repo</a>
-    </td>
-    <td width="50%" valign="top">
-      <h3>🌐 dwaX Portfolio</h3>
-      <p>My terminal-themed portfolio — interactive shell, project showcase & blog. <b>Vanilla HTML/CSS/JS</b>, no framework, no build step.</p>
-      <p>
-        <img src="https://img.shields.io/badge/HTML5-041828?style=flat-square&logo=html5&logoColor=38b6ff"/>
-        <img src="https://img.shields.io/badge/CSS3-041828?style=flat-square&logo=css3&logoColor=38b6ff"/>
-        <img src="https://img.shields.io/badge/JavaScript-041828?style=flat-square&logo=javascript&logoColor=38b6ff"/>
-      </p>
-      <a href="https://github.com/dwaXGamer/dwayne-mhlanga-portfolio">→ view repo</a>
-    </td>
-  </tr>
-</table>
-
-<br/>
-
-<!-- ══════════════════════ ARSENAL ══════════════════════ -->
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=20&pause=99999&color=38B6FF&width=320&height=32&lines=%24+tech+--arsenal" alt="tech" />
-
-<p>
-  <img src="https://skillicons.dev/icons?i=linux,ubuntu,bash,python,js,php,git,docker,mysql,firebase,figma&perline=11" alt="tech stack" />
-</p>
-
-<p>
-  <b>🔐 Security:</b>&nbsp;
-  <img src="https://img.shields.io/badge/Kali_Linux-041828?style=flat-square&logo=kalilinux&logoColor=38b6ff"/>
-  <img src="https://img.shields.io/badge/Nmap-041828?style=flat-square&logo=nmap&logoColor=38b6ff"/>
-  <img src="https://img.shields.io/badge/Wireshark-041828?style=flat-square&logo=wireshark&logoColor=38b6ff"/>
-  <img src="https://img.shields.io/badge/Burp_Suite-041828?style=flat-square&logo=burpsuite&logoColor=38b6ff"/>
-  <img src="https://img.shields.io/badge/Metasploit-041828?style=flat-square&logo=metasploit&logoColor=38b6ff"/>
-</p>
-<p>
-  <b>☁️ Learning:</b>&nbsp;
-  <img src="https://img.shields.io/badge/Cloud_Security-041828?style=flat-square&logo=icloud&logoColor=38b6ff"/>
-  <img src="https://img.shields.io/badge/SIEM_&_Logging-041828?style=flat-square&logo=elasticstack&logoColor=38b6ff"/>
-  <img src="https://img.shields.io/badge/Incident_Response-041828?style=flat-square&logo=datadog&logoColor=38b6ff"/>
-</p>
-
-<br/>
-
-<!-- ══════════════════════ ROADMAP ══════════════════════ -->
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=20&pause=99999&color=38B6FF&width=320&height=32&lines=%24+roadmap+--2026" alt="roadmap" />
-
-<!-- EDIT THESE — swap in your real goals -->
-```diff
-+ [ ] Ship CipherNest v1 and write it up
-+ [ ] Earn a blue-team / cloud cert (BTL1, Security+, or AWS)
-+ [ ] Publish regular write-ups on the blog
-+ [ ] Land a cybersecurity job
-```
-
-<br/>
-
-<!-- ══════════════════════ STATS ══════════════════════ -->
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=20&pause=99999&color=38B6FF&width=280&height=32&lines=%24+stats+--live" alt="stats" />
+<img src="assets/section-whoami.svg" width="100%" alt="01 — whoami" />
 
 <p align="center">
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=dwaXGamer&theme=react&hide_border=true&background=0D1117&ring=38b6ff&fire=38b6ff&currStreakLabel=38b6ff&sideLabels=888888&dates=555555" height="170" alt="streak" />
-</p>
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=dwaXGamer&show_icons=true&hide_border=true&bg_color=0D1117&title_color=38b6ff&icon_color=38b6ff&text_color=cccccc&count_private=true" height="170" alt="stats" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=dwaXGamer&layout=compact&hide_border=true&bg_color=0D1117&title_color=38b6ff&text_color=cccccc&langs_count=8" height="170" alt="top langs" />
+  <a href="https://dwayne-mhlanga.vercel.app">
+    <img src="assets/about.svg" width="100%" alt="neofetch: Software Developer · DevSecOps. IT Consultant & Developer @ July28 Group. Digital Mindset, Harare & Bulawayo. BSc Cybersecurity & Forensic Auditing at UZ. Google Cybersecurity Professional Certificate." />
+  </a>
 </p>
 
-<br/>
-
-<!-- ══════════════════════ CONNECT ══════════════════════ -->
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=20&pause=99999&color=38B6FF&width=220&height=32&lines=%24+connect" alt="connect" />
+<img src="assets/section-projects.svg" width="100%" alt="02 — selected work" />
 
 <p align="center">
-  <a href="https://www.linkedin.com/in/dwayne-mhlanga-27b34614a/"><img src="https://img.shields.io/badge/LinkedIn-041828?style=for-the-badge&logo=linkedin&logoColor=38b6ff"/></a>
-  <a href="mailto:dwaynemhlangaa10@gmail.com"><img src="https://img.shields.io/badge/Email-041828?style=for-the-badge&logo=gmail&logoColor=38b6ff"/></a>
-  <a href="https://www.instagram.com/dwax_the_geek/"><img src="https://img.shields.io/badge/Instagram-041828?style=for-the-badge&logo=instagram&logoColor=38b6ff"/></a>
-  <a href="https://github.com/dwaXGamer"><img src="https://img.shields.io/badge/GitHub-041828?style=for-the-badge&logo=github&logoColor=38b6ff"/></a>
+  <a href="https://dwayne-mhlanga.vercel.app/cirrionops.html"><img src="assets/card-cirrionops.svg" width="49%" alt="CirrionOps — a lightweight SIEM + SOAR for smaller teams" /></a>
+  <a href="https://dwayne-mhlanga.vercel.app/cirrionpos.html"><img src="assets/card-cirrionpos.svg" width="49%" alt="Cirrion POS — offline-first point of sale with a tamper-evident hash chain" /></a>
+</p>
+<p align="center">
+  <a href="https://circle.gertynova.africa"><img src="assets/card-gertycircle.svg" width="49%" alt="GertyCircle — tenant-scoped, audited video meetings for the GertyNova ERP" /></a>
+  <a href="https://cvnest.link"><img src="assets/card-cvnest.svg" width="49%" alt="CVnest — CVs rewritten for each job, with Truth Guard" /></a>
+</p>
+<p align="center">
+  <a href="https://digital-mindset.vercel.app"><img src="assets/card-digitalmindset.svg" width="49%" alt="Digital Mindset — studio website with free security tools" /></a>
+  <a href="https://geeked-for-christ.vercel.app"><img src="assets/card-geekedforchrist.svg" width="49%" alt="Geeked for Christ — faith and tech blog, locked down" /></a>
+</p>
+
+<img src="assets/section-stack.svg" width="100%" alt="03 — arsenal" />
+
+<p align="center">
+  <img src="assets/stack.svg" width="100%" alt="Build: Python, TypeScript, JavaScript, React, Next.js, Electron, Flask, Fastify, PHP, Prisma, PostgreSQL, MySQL, SQLite, C#, Figma. Defend: Wireshark, Burp Suite, Metasploit, Kali Linux, Nmap, Sophos Firewall, SIEM & SOAR, Incident Response, DevSecOps. Cloud & Ops: Google Cloud, Google Workspace, Vercel, Docker, Linux, Bash, Git, GitHub, LiveKit, Firebase." />
+</p>
+
+<img src="assets/section-impact.svg" width="100%" alt="04 — impact" />
+
+<p align="center">
+  <img src="assets/impact.svg" width="100%" alt="11 projects built · 300+ automated tests on Cirrion POS · 99.7% network uptime · 8 cloud log sources parsed by CirrionOps" />
+</p>
+
+<img src="assets/section-hunt.svg" width="100%" alt="05 — threat hunt" />
+
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/dwaXGamer/dwaXGamer/output/snake-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/dwaXGamer/dwaXGamer/output/snake-light.svg" />
+    <img src="https://raw.githubusercontent.com/dwaXGamer/dwaXGamer/output/snake-dark.svg" width="100%" alt="A snake hunting through my contribution graph" />
+  </picture>
+</p>
+
+<img src="assets/section-connect.svg" width="100%" alt="06 — connect" />
+
+<p align="center">
+  <a href="https://dwayne-mhlanga.vercel.app"><img src="assets/btn-portfolio.svg" width="19%" alt="Portfolio" /></a>
+  <a href="https://www.linkedin.com/in/dwayne-mhlanga-27b34614a/"><img src="assets/btn-linkedin.svg" width="19%" alt="LinkedIn" /></a>
+  <a href="mailto:dwaynemhlangaa10@gmail.com"><img src="assets/btn-email.svg" width="19%" alt="Email" /></a>
+  <a href="https://x.com/dwayne_mhlanga"><img src="assets/btn-x.svg" width="19%" alt="X" /></a>
+  <a href="https://www.instagram.com/dwax_the_geek/"><img src="assets/btn-instagram.svg" width="19%" alt="Instagram" /></a>
 </p>
 
 <p align="center">
-  <img src="https://komarev.com/ghpvc/?username=dwaXGamer&label=Profile%20views&color=38b6ff&style=flat-square" alt="views"/>
+  <img src="assets/footer.svg" width="100%" alt="Built with intent. Secured by default." />
 </p>
 
 <p align="center">
-  <i>Built with purpose · Harare, Zimbabwe · 2026</i>
+  <img src="https://komarev.com/ghpvc/?username=dwaXGamer&label=profile%20views&color=38b6ff&style=flat-square" alt="profile views" />
 </p>
