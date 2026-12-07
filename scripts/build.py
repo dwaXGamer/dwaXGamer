@@ -16,7 +16,8 @@ os.makedirs(OUT, exist_ok=True)
 
 
 def hexrain(d, rows, x0, y0, step, size=13, opacity=0.07):
-    """Faint data lines behind the glass, so the refraction has something to bend."""
+    """Faint data lines behind the glass. Disabled: ~1000 extra shapes per card made pages slow."""
+    return ""
     import random
     rnd = random.Random(7)
     out = []
@@ -68,7 +69,7 @@ def hero():
     d.css.append("@keyframes glitch{0%,92%,100%{transform:translate(0,0);opacity:0}93%{transform:translate(-4px,1px);opacity:.7}95%{transform:translate(3px,-1px);opacity:.6}97%{transform:translate(-2px,0);opacity:.5}}"
                  ".gl{animation:glitch 7s steps(1) 2s infinite}")
     g1, _ = d.text("MHLANGA", 74, 308, 88, "display", fill=CYAN)
-    d.add(f'<g class="gl" style="mix-blend-mode:screen">{g1}</g>')
+
 
     d.t("Software developer with a cyber sense.", 78, 360, 28, "sansb", fill=ICE)
     d.t("I build products that ship secure by default, and the tools that defend them.",
@@ -481,12 +482,9 @@ def footer():
 if __name__ == "__main__":
     made = [hero(), about(), stack(), impact(), footer()]
     made += [section(*s) for s in [
-        ("whoami", "01", "whoami", "$ cat ~/about.md"),
-        ("projects", "02", "selected work", "$ ls ~/projects --live"),
-        ("stack", "03", "arsenal", "$ which --all"),
-        ("impact", "04", "impact", "$ tail -n 4 impact.log"),
-        ("hunt", "05", "threat hunt", "$ ./hunt --contributions"),
-        ("connect", "06", "connect", "$ ssh hello@dwaX"),
+        ("projects", "01", "selected work", "$ ls ~/projects --live"),
+        ("hunt", "02", "threat hunt", "$ ./hunt --contributions"),
+        ("connect", "03", "connect", "$ ssh hello@dwaX"),
     ]]
     made += [card(p, i) for i, p in enumerate(PROJECTS)]
     made += [social(*s, i) for i, s in enumerate(SOCIALS)]

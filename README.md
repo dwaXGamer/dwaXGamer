@@ -9,8 +9,6 @@
   </a>
 </p>
 
-<img src="assets/section-whoami.svg" width="100%" alt="01 — whoami" />
-
 <p align="center">
   <a href="https://dwayne-mhlanga.vercel.app">
     <img src="assets/about.svg" width="100%" alt="neofetch: Software Developer · DevSecOps. IT Consultant & Developer @ July28 Group. Digital Mindset, Harare & Bulawayo. BSc Cybersecurity & Forensic Auditing at UZ. Google Cybersecurity Professional Certificate." />
@@ -32,13 +30,9 @@
   <a href="https://geeked-for-christ.vercel.app"><img src="assets/card-geekedforchrist.svg" width="49%" alt="Geeked for Christ — faith and tech blog, locked down" /></a>
 </p>
 
-<img src="assets/section-stack.svg" width="100%" alt="03 — arsenal" />
-
 <p align="center">
   <img src="assets/stack.svg" width="100%" alt="Build: Python, TypeScript, JavaScript, React, Next.js, Electron, Flask, Fastify, PHP, Prisma, PostgreSQL, MySQL, SQLite, C#, Figma. Defend: Wireshark, Burp Suite, Metasploit, Kali Linux, Nmap, Sophos Firewall, SIEM & SOAR, Incident Response, DevSecOps. Cloud & Ops: Google Cloud, Google Workspace, Vercel, Docker, Linux, Bash, Git, GitHub, LiveKit, Firebase." />
 </p>
-
-<img src="assets/section-impact.svg" width="100%" alt="04 — impact" />
 
 <p align="center">
   <img src="assets/impact.svg" width="100%" alt="11 projects built · 300+ automated tests on Cirrion POS · 99.7% network uptime · 8 cloud log sources parsed by CirrionOps" />

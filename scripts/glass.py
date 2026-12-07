@@ -76,19 +76,13 @@ def data_uri(rel, mime):
 
 
 BASE_CSS = """
-@keyframes drift1{0%,100%{transform:translate(0,0) scale(1)}50%{transform:translate(70px,40px) scale(1.12)}}
-@keyframes drift2{0%,100%{transform:translate(0,0) scale(1)}50%{transform:translate(-90px,-30px) scale(.9)}}
-@keyframes drift3{0%,100%{transform:translate(0,0)}50%{transform:translate(40px,-60px)}}
 @keyframes blink{0%,49%{opacity:1}50%,100%{opacity:0}}
 @keyframes pulse{0%,100%{opacity:1}50%{opacity:.35}}
 @keyframes ping{0%{transform:scale(1);opacity:.7}100%{transform:scale(2.6);opacity:0}}
 @keyframes rise{from{opacity:0;transform:translateY(8px)}to{opacity:1;transform:none}}
 @keyframes spin{to{transform:rotate(360deg)}}
 @keyframes spinr{to{transform:rotate(-360deg)}}
-.b1{animation:drift1 16s ease-in-out infinite}
-.b2{animation:drift2 19s ease-in-out infinite}
-.b3{animation:drift3 13s ease-in-out infinite}
-.b1,.b2,.b3,.ping,.rise,.spin,.spinr{transform-box:fill-box;transform-origin:center}
+.ping,.rise,.spin,.spinr{transform-box:fill-box;transform-origin:center}
 .blink{animation:blink 1.06s step-end infinite}
 .pulse{animation:pulse 2.4s ease-in-out infinite}
 .ping{animation:ping 2.4s cubic-bezier(0,0,.2,1) infinite}
@@ -251,7 +245,7 @@ class Doc:
                  f'fill="none" stroke="url(#rim)" stroke-opacity=".55" stroke-width="1.5"/>')
 
     # ── liquid glass panel ───────────────────────────────────────────
-    def glass(self, x, y, w, h, r=24, refract=True, wobble=False, shine=True,
+    def glass(self, x, y, w, h, r=24, refract=True, wobble=False, shine=False,
               tint=1.0, shadow=True, shine_delay=0, strength=70, blur=14, saturate=1.6):
         cid, fid = self.uid("gc"), self.uid("gf")
         shape = f'x="{x}" y="{y}" width="{w}" height="{h}" rx="{r}"'
@@ -263,14 +257,14 @@ class Doc:
         out.append(f'<g clip-path="url(#{cid})">')
         if refract:
             anim = ""
-            if wobble:
+            if False:
                 anim = ('<animate attributeName="baseFrequency" dur="22s" repeatCount="indefinite" '
                         'values="0.0055 0.009;0.008 0.006;0.0055 0.009"/>')
             pad = 60
             self.defs.append(
                 f'<filter id="{fid}" filterUnits="userSpaceOnUse" x="{x - pad}" y="{y - pad}" '
                 f'width="{w + 2 * pad}" height="{h + 2 * pad}" color-interpolation-filters="sRGB">'
-                f'<feTurbulence type="fractalNoise" baseFrequency="0.0055 0.009" numOctaves="2" seed="{self.n}" result="n">{anim}</feTurbulence>'
+                f'<feTurbulence type="fractalNoise" baseFrequency="0.0055 0.009" numOctaves="1" seed="{self.n}" result="n">{anim}</feTurbulence>'
                 f'<feGaussianBlur in="SourceGraphic" stdDeviation="{blur}" result="b"/>'
                 f'<feDisplacementMap in="b" in2="n" scale="{strength}" xChannelSelector="R" yChannelSelector="G" result="d"/>'
                 f'<feColorMatrix in="d" type="saturate" values="{saturate}" result="s"/>'
