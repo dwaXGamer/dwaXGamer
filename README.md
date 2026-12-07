@@ -69,13 +69,6 @@ I'm studying for a **BSc in Cybersecurity & Forensic Auditing** at the Universit
   </tr>
 </table>
 
-<br /><img src="assets/badges/status-building.svg" height="20" alt="building" /> | A lightweight SIEM + SOAR for small teams. Parses logs from Linux, Microsoft 365, Azure, Google Cloud, AWS and Okta, runs YAML detections and opens cases. Containment waits for a human. <br /><sub>Python · Flask · SQLite</sub> |
-| **[Cirrion POS](https://dwayne-mhlanga.vercel.app/cirrionpos.html)** <br /><img src="assets/badges/status-rolling-out.svg" height="20" alt="rolling out" /> | Point of sale that keeps selling offline. Every sale is signed into a gapless hash chain, so an edited or deleted sale breaks it. 300+ automated tests. <br /><sub>TypeScript · Electron · Fastify · PostgreSQL</sub> |
-| **[GertyCircle](https://gertycircle.com)** <br /><img src="assets/badges/status-live.svg" height="20" alt="live" /> <img src="assets/badges/status-mobile-app.svg" height="20" alt="mobile app" /> | Video meetings with waiting and breakout rooms, polls, a live whiteboard, captions and consent-first recording. Every action is tenant-scoped and audited. Now building the mobile app. <br /><sub>LiveKit · WebRTC · TypeScript</sub> |
-| **[CVnest](https://cvnest.link)** <br /><img src="assets/badges/status-live.svg" height="20" alt="live" /> | Paste a job link, get your CV rewritten in the employer's language. Truth Guard holds back any claim you never made. <br /><sub>Next.js · Prisma · PostgreSQL · Claude API</sub> |
-| **[Digital Mindset](https://digital-mindset.vercel.app)** <br /><img src="assets/badges/status-live.svg" height="20" alt="live" /> | Our studio's site, with free security tools: an SME checklist, a scam quiz and an SPF / DKIM / DMARC checker. <br /><sub>HTML · CSS · JavaScript</sub> |
-| **[Geeked for Christ](https://geeked-for-christ.vercel.app)** <br /><img src="assets/badges/status-live.svg" height="20" alt="live" /> | Faith and tech blog with narrated posts. Strict CSP, required admin 2FA, argon2id and an audit log. <br /><sub>Next.js · Prisma · PostgreSQL</sub> |
-
 <br />
 
 ### `~/stack`
